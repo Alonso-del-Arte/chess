@@ -3031,6 +3031,12 @@ eventual capture of your queenside rook with Bxa8.
 3. exd5 Qxd5
 4. Be2
 
+##### Sicilian defense, Alapin variation
+
+1. e4 c5
+2. c3 e6
+3. Nf3 b6
+
 ##### Sicilian defense, Lasker-Dunne variation
 
 1. e4 c5
