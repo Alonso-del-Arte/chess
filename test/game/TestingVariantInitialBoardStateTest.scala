@@ -41,6 +41,12 @@ class TestingVariantInitialBoardStateTest {
     assertEquals(expected, actual)
   }
 
+  @Test def testPrevState(): Unit = {
+    println("prevState")
+    val msg = "Initial board state should have null previous state"
+    assertNull(TestingVariantInitialBoardState.prevState, msg)
+  }
+
   @Test def testCapturedPieces(): Unit = {
     println("capturedPieces")
     val msg = "Initial board state should have no captured pieces"
