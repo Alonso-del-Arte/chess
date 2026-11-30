@@ -37,7 +37,7 @@ class TestingVariantInitialBoardStateTest {
       RegularPosition("c1") -> game.pieces.lightgray.PointyHatGuy,
       RegularPosition("d1") -> game.pieces.lightgray.Empress,
       RegularPosition("e1") -> game.pieces.lightgray.Emperor)
-    val actual = InitialBoardState.positionedPieces
+    val actual = TestingVariantInitialBoardState.positionedPieces
     assertEquals(expected, actual)
   }
 
