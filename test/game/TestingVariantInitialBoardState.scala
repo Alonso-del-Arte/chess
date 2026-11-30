@@ -27,7 +27,7 @@ object TestingVariantInitialBoardState extends BoardState(RegularBoard, DarkGray
 
     override def moveCount: Int = 0
 
-  }, Set(game.pieces.NeutralPawn)) {
+  }, Set()) {
 
   override def isInitial: Boolean = true
 
