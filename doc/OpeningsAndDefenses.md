@@ -5203,6 +5203,12 @@ Likely to continue
 
 #### Sicilian defense, Alapin variation
 
+1. c3 b6 
+2. Nf3 e6 
+3. e4 c5
+
+#### Sicilian defense, Alapin variation
+
 1. c3 d6
 2. e4
 
