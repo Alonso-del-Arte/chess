@@ -20,14 +20,7 @@ object TestingVariantInitialBoardState extends BoardState(RegularBoard, DarkGray
     RegularPosition("b1") -> game.pieces.lightgray.Horse,
     RegularPosition("c1") -> game.pieces.lightgray.PointyHatGuy,
     RegularPosition("d1") -> game.pieces.lightgray.Empress,
-    RegularPosition("e1") -> game.pieces.lightgray.Emperor),
-  new BoardState(RegularBoard, Black, Map(), null) {
-
-    override def plyCount: Int = 0
-
-    override def moveCount: Int = 0
-
-  }) {
+    RegularPosition("e1") -> game.pieces.lightgray.Emperor), null) {
 
   override def isInitial: Boolean = true
 
