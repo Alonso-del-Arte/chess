@@ -59,4 +59,12 @@ class TestingVariantInitialBoardStateTest {
       "Initial board state should be initial")
   }
 
+  @Test def testPlyCount(): Unit = {
+    println("plyCount")
+    val expected = 0
+    val actual = TestingVariantInitialBoardState.plyCount
+    val msg = s"Ply count for initial board state should be $expected"
+    assertEquals(expected, actual, msg)
+  }
+
 }
