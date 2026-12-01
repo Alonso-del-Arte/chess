@@ -53,4 +53,10 @@ class TestingVariantInitialBoardStateTest {
     assert(TestingVariantInitialBoardState.capturedPieces.isEmpty, msg)
   }
 
+  @Test def testIsInitial(): Unit = {
+    println("isInitial")
+    assert(TestingVariantInitialBoardState.isInitial,
+      "Initial board state should be initial")
+  }
+
 }
