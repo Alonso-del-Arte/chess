@@ -28,7 +28,7 @@ object TestingVariantInitialBoardState extends BoardState(RegularBoard, DarkGray
    * Gives the number of plies in the game so far.
    * @return Always 0.
    */
-  override def plyCount: Int = -1
+  override def plyCount: Int = 0
 
   /**
    * Gives the number of moves in the game so far.
