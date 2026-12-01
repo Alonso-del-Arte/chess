@@ -22,7 +22,7 @@ object TestingVariantInitialBoardState extends BoardState(RegularBoard, DarkGray
     RegularPosition("d1") -> game.pieces.lightgray.Empress,
     RegularPosition("e1") -> game.pieces.lightgray.Emperor), null) {
 
-  override def isInitial: Boolean = true
+  override def isInitial: Boolean = false
 
   /**
    * Gives the number of plies in the game so far.
