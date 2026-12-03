@@ -1,5 +1,10 @@
 package game
 
+/**
+ * The initial board state for a testing variant. The sides are Dark Gray and
+ * Light Gray. Each side gets one each of an emperor, an empress, a pointy hat
+ * guy, a horse and a tower, and five pawns.
+ */
 object TestingVariantInitialBoardState extends BoardState(RegularBoard, DarkGray,
   Map(RegularPosition("d8") -> game.pieces.darkgray.Empress,
     RegularPosition("e8") -> game.pieces.darkgray.Emperor,
