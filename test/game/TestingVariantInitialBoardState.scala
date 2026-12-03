@@ -37,9 +37,9 @@ object TestingVariantInitialBoardState extends BoardState(RegularBoard, DarkGray
 
   /**
    * Gives the number of moves in the game so far.
-   * @return Always 0.
+   * @return Always 0, since this is an initial board state.
    */
-  override def moveCount: Int = -1
+  override def moveCount: Int = 0
 
 }
 
