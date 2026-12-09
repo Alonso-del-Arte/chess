@@ -86,7 +86,12 @@ class InitialBoardStateTest {
     assertEquals(expected, actual, msg)
   }
 
-  // TODO: Test equals()
+  @Test def testReferentialEquality(): Unit = {
+    assert(InitialBoardState.equals(InitialBoardState),
+      "Initial board state should be equal to itself")
+  }
+
+  // TODO: Write more tests for equals()
 
   @Test def testHashCode(): Unit = {
     val expected = 0
