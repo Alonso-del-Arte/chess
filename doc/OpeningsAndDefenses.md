@@ -5201,6 +5201,11 @@ Likely to continue
 
 2. ... d5
 
+##### MacLeod attack, Lasa gambit
+
+1. c3 e5
+2. e4 f5
+
 #### Sicilian defense, Alapin variation
 
 1. c3 b6 
