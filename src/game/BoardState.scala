@@ -56,6 +56,10 @@ abstract class BoardState(val board: Board, val nextToPlay: Player,
   override def equals(other: Any): Boolean = false
 
   // TODO: Write tests for this
+  // The idea here is that initial board state will have hash code 0. Later
+  // board states will have hash codes that measure how different the board
+  // state is from the initial board state. The number of moves should be in
+  // some group of bits in the hash code.
   override def hashCode: Int = Int.MaxValue
 
 }
