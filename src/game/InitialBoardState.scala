@@ -49,7 +49,7 @@ object InitialBoardState extends BoardState(RegularBoard, White,
   override def moveCount: Int = 0
 
   // TODO: Write tests for this
-  override def equals(other: Any): Boolean = true
+  override def equals(other: Any): Boolean = other != null
 
   override def hashCode: Int = 0
 
