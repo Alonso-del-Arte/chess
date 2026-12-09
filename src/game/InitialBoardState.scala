@@ -51,7 +51,6 @@ object InitialBoardState extends BoardState(RegularBoard, White,
   // TODO: Write tests for this
   override def equals(other: Any): Boolean = false
 
-  // TODO: Write a test for this
-  override def hashCode: Int = Int.MinValue
+  override def hashCode: Int = 0
 
 }
