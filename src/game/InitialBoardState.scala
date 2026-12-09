@@ -48,4 +48,10 @@ object InitialBoardState extends BoardState(RegularBoard, White,
    */
   override def moveCount: Int = 0
 
+  // TODO: Write tests for this
+  override def equals(other: Any): Boolean = false
+
+  // TODO: Write a test for this
+  override def hashCode(): Int = Int.MinValue
+
 }
