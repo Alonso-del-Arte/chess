@@ -23,7 +23,7 @@ object RelativePositionRangeTest {
 
 class RelativePositionRangeTest {
 
-  @Test def testCompanionObjectApply(): Unit = {
+  @Test def testApplyOneParam(): Unit = {
     val offsetX = Random.nextInt(8) - 4
     val offsetY = Random.nextInt(8) - 4
     val expected = new RelativePosition(offsetX, offsetY)
