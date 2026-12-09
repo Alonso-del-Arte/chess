@@ -27,11 +27,9 @@ class RelativePositionRangeTest {
     val offsetX = Random.nextInt(8) - 4
     val offsetY = Random.nextInt(8) - 4
     val expected = new RelativePosition(offsetX, offsetY)
-    val spotAppliedRange = RelativePositionRange(expected)
-    val actualStart = spotAppliedRange.start
-    val actualFinish = spotAppliedRange.finish
-    assertEquals(expected, actualStart)
-    assertEquals(expected, actualFinish)
+    val range = RelativePositionRange(expected)
+    assertEquals(expected, range.start)
+    assertEquals(expected, range.finish)
   }
 
   @Test def testDetermineStep(): Unit = {
