@@ -86,4 +86,12 @@ class InitialBoardStateTest {
     assertEquals(expected, actual, msg)
   }
 
+  // TODO: Test equals()
+
+  @Test def testHashCode(): Unit = {
+    val expected = 0
+    val actual = InitialBoardState.hashCode
+    assertEquals(expected, actual)
+  }
+
 }
