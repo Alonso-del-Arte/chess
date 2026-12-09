@@ -91,6 +91,10 @@ class InitialBoardStateTest {
       "Initial board state should be equal to itself")
   }
 
+  @Test def testNotEqualsNull(): Unit = {
+    assertNotEquals(InitialBoardState, null)
+  }
+
   // TODO: Write more tests for equals()
 
   @Test def testHashCode(): Unit = {
