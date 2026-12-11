@@ -53,6 +53,9 @@ abstract class BoardState(val board: Board, val nextToPlay: Player,
   def moveCount: Int
 
   // TODO: Write tests for this
+  def hasMovedFromInitial(piece: Piece): Boolean = false
+
+  // TODO: Write tests for this
   override def equals(other: Any): Boolean = false
 
   // TODO: Write tests for this

@@ -1,5 +1,7 @@
 package game
 
+import game.pieces.Piece
+
 object InitialBoardState extends BoardState(RegularBoard, White,
   Map(new RegularPosition(1, 1) -> game.pieces.white.QueenSideRook,
     new RegularPosition(2, 1) -> game.pieces.white.QueenSideKnight,
@@ -47,6 +49,9 @@ object InitialBoardState extends BoardState(RegularBoard, White,
    * @return Always 0.
    */
   override def moveCount: Int = 0
+
+  // TODO: Write tests for this
+  override def hasMovedFromInitial(piece: Piece): Boolean = true
 
   // TODO: Write tests for this
   override def equals(other: Any): Boolean = other != null
