@@ -86,6 +86,15 @@ class InitialBoardStateTest {
     assertEquals(expected, actual, msg)
   }
 
+  @Test def testHasMovedFromInitial(): Unit = {
+    println("hasMovedFromInitial")
+    val pieces = InitialBoardState.positionedPieces.values
+    pieces.foreach(piece => {
+      val message = s"Piece $piece should not be moved from initial position"
+      assert(!InitialBoardState.hasMovedFromInitial(piece), message)
+    })
+  }
+
   @Test def testReferentialEquality(): Unit = {
     assert(InitialBoardState.equals(InitialBoardState),
       "Initial board state should be equal to itself")
