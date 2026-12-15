@@ -1,5 +1,7 @@
 package game
 
+import game.pieces.Piece
+
 /**
  * The initial board state for a testing variant. The sides are Dark Gray and
  * Light Gray. Each side gets one each of an emperor, an empress, a pointy hat
@@ -40,6 +42,8 @@ object TestingVariantInitialBoardState extends BoardState(RegularBoard, DarkGray
    * @return Always 0, since this is an initial board state.
    */
   override def moveCount: Int = 0
+
+  override def hasMovedFromInitial(piece: Piece): Boolean = true
 
 }
 
