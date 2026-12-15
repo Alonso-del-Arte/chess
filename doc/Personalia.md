@@ -19,7 +19,8 @@ first to surpass Kasparov's rating.
 
 ## D
 
-* **D&imacr;ng L&igrave;r&eacute;n** &mdash; Chess world champion since 2023.
+* **D&imacr;ng L&igrave;r&eacute;n** &mdash; Chess world champion from 2023 to 
+2024.
 * **Gukesh Dommaraju** &mdash; Chess world champion from 2024 to 2026.
 * **Robert T. Durkin** &mdash; Chess player from Milwaukee who won quite a few 
 important games with the opening 1. Na3, which is now named after him.
