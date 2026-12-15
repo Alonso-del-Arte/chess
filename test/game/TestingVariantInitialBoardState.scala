@@ -43,7 +43,7 @@ object TestingVariantInitialBoardState extends BoardState(RegularBoard, DarkGray
    */
   override def moveCount: Int = 0
 
-  override def hasMovedFromInitial(piece: Piece): Boolean = true
+  override def hasMovedFromInitial(piece: Piece): Boolean = false
 
 }
 
