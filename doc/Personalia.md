@@ -20,6 +20,7 @@ first to surpass Kasparov's rating.
 ## D
 
 * **D&imacr;ng L&igrave;r&eacute;n** &mdash; Chess world champion since 2023.
+* **Gukesh Dommaraju** &mdash; Chess world champion from 2024 to 2026.
 * **Robert T. Durkin** &mdash; Chess player from Milwaukee who won quite a few 
 important games with the opening 1. Na3, which is now named after him.
 
@@ -95,6 +96,7 @@ articles about chess. The opening 1. Nf3 is sometimes named after him.
 
 * **Anthony Edward Santasiere** &mdash; Middle school math teacher best known 
 today for Santasiere's folly.
+* **Javokhir Sindarov** &mdash; Chess world champion since December 2026.
 * **Vasily Smyslov** &mdash; Chess world champion in 1957.
 * **Boris Spassky** &mdash; Chess world champion in 1969.
 * **Wilhelm Steinitz** &mdash; Chess player acknowledged as the first world 
