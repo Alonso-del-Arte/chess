@@ -75,4 +75,14 @@ class TestingVariantInitialBoardStateTest {
     assertEquals(expected, actual, msg)
   }
 
+  @Test def testHasMovedFromInitial(): Unit = {
+    println("hasMovedFromInitial")
+    val pieces = TestingVariantInitialBoardState.positionedPieces.values
+    pieces.foreach(piece => {
+      val message = s"Piece $piece should not be moved from initial position"
+      assert(!TestingVariantInitialBoardState.hasMovedFromInitial(piece),
+        message)
+    })
+  }
+
 }
