@@ -2167,6 +2167,18 @@ the status of the case. The protagonist of the show explains what the Pillsbury
 attack is, but all this does for the plot is show that both the villain and the 
 protagonist are very smart people.
 
+###### Queen's gambit declined, orthodox, Pillsbury variation
+
+1. d4 d5 
+2. c4 e6 
+3. Nc3 Nf6 
+4. Bg5 Be7 
+5. e3 O-O 
+6. Nf3 Nbd7 
+7. Rc1 b6 
+8. cxd5 exd5 
+9. Bd3
+
 ###### Queen's gambit declined, pseudo-Tarrasch defense
 
 1. d4 d5 
