@@ -2147,7 +2147,27 @@ May continue
 
 3. Nf3
 
-##### Queen's gambit declined, pseudo-Tarrasch defense
+###### Queen's gambit declined, modern, Pillsbury attack
+
+1. d4 d5 
+2. c4 e6 
+3. Nc3 Nf6 
+4. Bg5 Be7 
+5. e3 O-O 
+6. Nf3 b6 
+7. Bd3 Bb7 
+8. cxd5 exd5 
+9.Ne5
+
+This opening is mentioned in an episode of *High Potential*. A criminal genius 
+being interrogated by the police makes an offhanded request for a snack, 
+preferably "something Pillsbury." But it's actually not his brand preference or 
+even apparently a clumsy product placement, but a very belabored metaphor for 
+the status of the case. The protagonist of the show explains what the Pillsbury 
+attack is, but all this does for the plot is show that both the villain and the 
+protagonist are very smart people.
+
+###### Queen's gambit declined, pseudo-Tarrasch defense
 
 1. d4 d5 
 2. c4 e6 
