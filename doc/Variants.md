@@ -727,6 +727,18 @@ home rank of an opponent.
 As for castling, it seems to be allowed, but I don't know how advisable it is in 
 4-player chess.
 
+### Trapdoor chess
+
+After the twelfth move, the outermost squares of the board (those with fewer 
+than eight immediately neighboring squares) fall down a trapdoor, taking with 
+them whatever pieces were unfortunate enough to be on those squares. If one 
+side's king falls down that way but not the opponent's king, then that side's 
+player loses and the opponent wins.
+
+Castling is not advised. However, the first time I played, I did castle and my 
+opponent did as well soon after. But I had more time to get my king to the inner 
+squares.
+
 ### 3D chess
 
 On *Star Trek* and *Star Trek: The Next Generation* we sometimes see a variant 
