@@ -729,6 +729,24 @@ As for castling, it seems to be allowed, but I don't know how advisable it is in
 
 ### Trapdoor chess
 
+A special board is used with trap doors through which pieces can fall down. It 
+is possible though cumbersome to play these variants using a standard physical 
+board.
+
+#### Generic trapdoor chess
+
+Once a piece of a side moves off the starting position, that side's player has 
+five moves to either move that piece or forfeit it to the trap door.
+
+Castling is not advised, because then both the king and the castling rook are on
+
+a clock to move or be lost. And if you lose your king that way, you lose the 
+game. 
+
+FINISH WRITING
+
+#### Beast Games Trap Door Chess
+
 After the twelfth move, the outermost squares of the board (those with fewer 
 than eight immediately neighboring squares) fall down a trapdoor, taking with 
 them whatever pieces were unfortunate enough to be on those squares. If one 
@@ -738,6 +756,9 @@ player loses and the opponent wins.
 Castling is not advised. However, the first time I played, I did castle and my 
 opponent did as well soon after. But I had more time to get my king to the inner 
 squares.
+
+Pawn promotion is perhaps theoretically possible, but practically impossible if 
+both players are playing to win.
 
 ### 3D chess
 
