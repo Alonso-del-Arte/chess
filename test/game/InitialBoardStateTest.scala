@@ -104,6 +104,12 @@ class InitialBoardStateTest {
     assertNotEquals(InitialBoardState, null)
   }
 
+  @Test def testNotEqualsDiffClass(): Unit = {
+    val obj = BoardStateTest.passThrough(this)
+    val msg = s"Initial board state should not equal ${this.toString}"
+    assert(!InitialBoardState.equals(obj), msg)
+  }
+
   // TODO: Write more tests for equals()
 
   @Test def testHashCode(): Unit = {
