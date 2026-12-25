@@ -1352,6 +1352,15 @@ Likely followed up with
 1. c4 e5
 2. Nc3
 
+###### English opening, Botvinnik system
+
+1. c4 e5
+2. Nc3 Nc6
+3. g3 g6
+4. Bg2 Bg7
+5. d3 d6
+6. e4
+
 ##### King's English, two knights variation
 
 1. c4 e5
