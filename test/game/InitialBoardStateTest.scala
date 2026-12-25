@@ -112,7 +112,7 @@ class InitialBoardStateTest {
     assertEquals(expected, actual)
   }
 
-  private object MockInitialBoardState extends BoardState(RegularBoard, White,
+  private object MockInitialBoardState extends BoardState(RegularBoard, Black,
     Map(new RegularPosition(1, 1) -> game.pieces.white.QueenSideRook,
       new RegularPosition(2, 1) -> game.pieces.white.QueenSideKnight,
       new RegularPosition(3, 1) -> game.pieces.white.QueenSideBishop,
