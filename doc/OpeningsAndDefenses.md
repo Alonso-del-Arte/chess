@@ -2025,9 +2025,24 @@ less likely, 3. ... Be7.
 2. Nf3 Nf6 
 3. Bf4
 
-Even if Black does not play d5 or Nf6, it is still possible for White to set up 
-a neat trap in a which an early check leads to queen capture by causing the 
-\[FINISH WRITING\]
+What if Black plays neither d5 nor Nf6? White can still put the bishop on
+f4 and bring the queen's knight to c3, as in the Jobava London. Watch what
+happens when Black tries to chase that knight away with a pawn.
+
+1. d4 b6
+2. Bf4 Bb7
+3. Nc3 g6
+4. Nb5 a6?
+5. Nxc7+ Qxc7
+6. Bxc7
+
+Why must Black give up the queen? Black's own pieces box in the king, and
+a knight's check can't be blocked. Only the queen can take the knight on
+c7, a square the bishop on f4 has guarded since move 2.
+
+Instead of 4. ... a6, Black could play 4. ... d6. Now the pawn cuts off
+the bishop, so after 5. Nxc7+ Qxc7 White can't take the queen. In the
+line with 1. ... d5 above, the king may be able to escape to d7.
 
 ###### Torre attack
 
