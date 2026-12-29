@@ -1019,9 +1019,58 @@ because checkmate is usually not the goal. Instead, opening puzzles are about
 gaining a tactical advantage that will hopefully pay off in the middlegame or 
 the endgame.
 
-TODO: Two or three opening puzzles
+### Chasing the knight away
 
-FINISH WRITING
+Here's a little trap you can set in the London system.
+
+1. d4 Nf6
+2. Bf4 b6
+3. Nc3 Bb7
+4. Nb5 a6
+
+White to play. Black has just attacked the knight on b5 with a pawn. The
+knight can give check on two different squares. Which check forces Black to
+give up the queen?
+
+![Pawn on a6 attacking the b5 knight](../diagrams/openings/LondonC7Pawn.png)
+
+FEN: rn1qkb1r/1bpppppp/pp3n2/1N6/3P1B2/8/PPP1PPPP/R2QKBNR w KQkq - 0 5
+
+<details>
+<summary>Show the solution for White</summary>
+
+After 5. Nd6+ either the c-pawn or the e-pawn can take the knight. What
+about 5. Nxc7+? Black's own pieces occupy all five squares next to the
+king. A knight's check can't be blocked, and only the queen can take the
+knight on c7.
+
+Now look along the diagonal from f4 through e5 and d6. After 5. ... Qxc7
+the bishop takes the queen with 6. Bxc7.
+
+</details>
+
+### One letter makes a difference
+
+Go back to White's fourth move. This time Black plays 4. ... Na6 instead
+of 4. ... a6. White plays 5. Nxc7+ just the same.
+
+Black to play. Two pieces can take the knight. How do you get out of
+check without losing your queen?
+
+![Knights on a6 and c7, Black in check](../diagrams/openings/LondonC7Knight.png)
+
+FEN: r2qkb1r/pbNppppp/np3n2/8/3P1B2/8/PPP1PPPP/R2QKBNR b KQkq - 0 5
+
+<details>
+<summary>Show the solution for Black</summary>
+
+Play 5. ... Nxc7. If White keeps taking with 6. Bxc7, you have 6. ... Qxc7.
+You've traded a knight and a pawn for a knight and a bishop.
+
+What if you take with the queen first? After 5. ... Qxc7 6. Bxc7 Nxc7
+you've captured the same two pieces, but paid a queen and a pawn for them.
+
+</details>
 
 ## Middlegame puzzles
 
