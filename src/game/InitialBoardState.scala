@@ -62,9 +62,6 @@ object InitialBoardState extends BoardState(RegularBoard, White,
    */
   override def hasMovedFromInitial(piece: Piece): Boolean = false
 
-  // TODO: Write tests for this
-  override def equals(other: Any): Boolean = other.isInstanceOf[BoardState]
-
   override def hashCode: Int = 0
 
 }
