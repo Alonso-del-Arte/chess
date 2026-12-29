@@ -110,6 +110,11 @@ class InitialBoardStateTest {
     assert(!InitialBoardState.equals(obj), msg)
   }
 
+  @Test def testNotEqualsDiffState(): Unit = {
+    val msg = "Regular initial should not match testing variant initial"
+    assert(!InitialBoardState.equals(TestingVariantInitialBoardState), msg)
+  }
+
   // TODO: Write more tests for equals()
 
   @Test def testHashCode(): Unit = {
