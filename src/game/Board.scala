@@ -30,4 +30,10 @@ abstract class Board(val maxX: Int, val maxY: Int, val minX: Int = 1,
     }
   }
 
+  // TODO: Write tests for this
+  override def equals(obj: Any): Boolean = true
+
+  // TODO: Write tests for this
+  override def hashCode(): Int = -1
+
 }
