@@ -91,4 +91,12 @@ class RegularBoardTest {
     assert(!RegularBoard.equals(other), msg)
   }
 
+  @Test
+  def testNotEqualsDiffMaxY(): Unit = {
+    val diffMaxY = Random.nextInt(8) + 9
+    val other = new BoardImpl(8, diffMaxY, 1, 1)
+    val msg = s"Regular board should not equal board with max Y = $diffMaxY"
+    assert(!RegularBoard.equals(other), msg)
+  }
+
 }
