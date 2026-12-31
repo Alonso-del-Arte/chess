@@ -83,4 +83,12 @@ class RegularBoardTest {
     assert(!RegularBoard.equals(other), msg)
   }
 
+  @Test
+  def testNotEqualsDiffMaxX(): Unit = {
+    val diffMaxX = Random.nextInt(8) + 9
+    val other = new BoardImpl(diffMaxX, 8, 1, 1)
+    val msg = s"Regular board should not equal board with max X = $diffMaxX"
+    assert(!RegularBoard.equals(other), msg)
+  }
+
 }
