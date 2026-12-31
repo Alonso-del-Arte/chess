@@ -5,6 +5,8 @@ import java.awt.Color
 import org.junit.jupiter.api.Assertions._
 import org.junit.jupiter.api.Test
 
+import scala.util.Random
+
 class RegularBoardTest {
 
   @Test def testContains(): Unit = {
@@ -59,6 +61,14 @@ class RegularBoardTest {
     println("equals")
     val msg = "Regular board should equal itself"
     assert(RegularBoard.equals(RegularBoard), msg)
+  }
+
+  @Test
+  def testNotEqualsDiffMinX(): Unit = {
+    val diffMinX = Random.nextInt(8) + 1
+    val other = new BoardImpl(8, 8, diffMinX, 1)
+    val msg = s"Regular board should not equal board with min X = $diffMinX"
+    assert(!RegularBoard.equals(other), msg)
   }
 
 }
