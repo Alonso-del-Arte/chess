@@ -54,4 +54,11 @@ class RegularBoardTest {
     }
   }
 
+  @Test
+  def testEquals(): Unit = {
+    println("equals")
+    val msg = "Regular board should equal itself"
+    assert(RegularBoard.equals(RegularBoard), msg)
+  }
+
 }
