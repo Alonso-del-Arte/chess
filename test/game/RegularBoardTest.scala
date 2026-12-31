@@ -56,6 +56,10 @@ class RegularBoardTest {
     }
   }
 
+  // TODO: Write test for not equals null
+
+  // TODO: Write test for not equals diff class
+
   @Test
   def testEquals(): Unit = {
     println("equals")
