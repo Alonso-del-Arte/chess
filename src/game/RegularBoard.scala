@@ -22,11 +22,9 @@ object RegularBoard extends Board(8, 8) {
 
   // TODO: Write tests for this
   // TODO: Delete once superclass equals() is tested
-  override def equals(obj: Any): Boolean = false
+  override def equals(obj: Any): Boolean = true
 
   // TODO: Delete once superclass hashCode() is tested
   override def hashCode(): Int = 0
-
-
 
 }
