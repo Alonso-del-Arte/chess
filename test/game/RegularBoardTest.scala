@@ -75,4 +75,12 @@ class RegularBoardTest {
     assert(!RegularBoard.equals(other), msg)
   }
 
+  @Test
+  def testNotEqualsDiffMinY(): Unit = {
+    val diffMinY = Random.nextInt(8) + 1
+    val other = new BoardImpl(8, 8, 1, diffMinY)
+    val msg = s"Regular board should not equal board with min Y = $diffMinY"
+    assert(!RegularBoard.equals(other), msg)
+  }
+
 }
