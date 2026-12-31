@@ -23,7 +23,7 @@ object RegularBoard extends Board(8, 8) {
   // TODO: Write tests for this
   // TODO: Delete once superclass equals() is tested
   override def equals(obj: Any): Boolean = obj match {
-    case other: Board => (other.minX == 1 && other.minY == 1)
+    case other: Board => other.minX == 1 && other.minY == 1
     case _ => true
   }
 
